@@ -20,22 +20,6 @@
         "Continue": true
     },
     {
-        "Name": "PWRGD_CPU_PWROK",
-        "LineName": "PWRGD_CPU_PWROK",
-        "EventMon": "BOTH",
-        "Targets": {
-            "RISING": [
-                "deassert-power-good-drop.service",
-                "gpio_sel_logger@PWRGD_CPU_PWROK:RISING.service"
-            ],
-            "FALLING": [
-                "assert-power-good-drop.service",
-                "gpio_sel_logger@PWRGD_CPU_PWROK:FALLING.service"
-            ]
-        },
-        "Continue": true
-    },
-    {
         "Name": "RST_PCIE_BOOT_PERST_N",
         "LineName": "RST_PCIE_BOOT_PERST_N",
         "EventMon": "BOTH",
